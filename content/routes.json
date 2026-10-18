@@ -1,0 +1,72 @@
+{
+  "/": {
+    "file": "home.html",
+    "title": "AlbionTheory: Game Development Company | Expert Game Studio",
+    "description": "AlbionTheory is a top-rated game development company and studio crafting immersive games for mobile, console, and Web3 platforms. Let\u2019s build your next hit."
+  },
+  "/careers": {
+    "file": "careers.html",
+    "title": "Careers at AlbionTheory",
+    "description": "Interested in working with AlbionTheory? Tell us about your experience in game development, art, or design."
+  },
+  "/contact": {
+    "file": "contact.html",
+    "title": "Albiontheory Contact Us | Discuss Your Game Project",
+    "description": "Have a game idea or project in mind? Contact AlbionTheory today to discuss your requirements and connect with our expert game developers."
+  },
+  "/game-art-services": {
+    "file": "game-art-services.html",
+    "title": "Game Art Studio | Game Art Services | Game Design Services | AlbionTheory",
+    "description": "AlbionTheory is a leading game art studio offering top-notch game art services and design solutions, crafting stunning visuals for all major platforms and genres."
+  },
+  "/services": {
+    "file": "services.html",
+    "title": "Game Development Services | Custom Game Design Services | AlbionTheory",
+    "description": "AlbionTheory offers expert game development services and tailored game design services to build high-quality games that deliver engaging gaming experiences."
+  },
+  "/services/blockchain-game-development": {
+    "file": "services-blockchain-game-development.html",
+    "title": "Blockchain Game Development Company | AlbionTheory",
+    "description": "AlbionTheory is a top blockchain game development company crafting NFT, play-to-earn, and Crypto games with cutting-edge design and expert developers."
+  },
+  "/services/casino-game-development": {
+    "file": "services-casino-game-development.html",
+    "title": "Casino Game Development Company | AlbionTheory",
+    "description": "AlbionTheory is a premier casino game development company with skilled casino game developers building secure, engaging, and custom casino games."
+  },
+  "/services/mobile-game-development": {
+    "file": "services-mobile-game-development.html",
+    "title": "Mobile Game Development Company | Mobile Game Developers",
+    "description": "AlbionTheory specializes in mobile game development and game app development, creating engaging, next-gen games with expert mobile game developers."
+  },
+  "/services/poker-game-development": {
+    "file": "services-poker-game-development.html",
+    "title": "Poker Game Development Company | Poker Game Developers",
+    "description": "As a top poker game development company, AlbionTheory delivers high-quality poker software with stunning graphics, smooth gameplay, and advanced features."
+  },
+  "/services/slot-game-development": {
+    "file": "services-slot-game-development.html",
+    "title": "Slot Game Development Company | Slot Game Developers",
+    "description": "Hire AlbionTheory, a top Slot game development company, to build stunning custom slot machines and game apps. Our Slot game developers turn ideas into hits."
+  },
+  "/services/unity-game-development": {
+    "file": "services-unity-game-development.html",
+    "title": "Unity Game Development Company | Unity 3D Game Developers",
+    "description": "AlbionTheory is a Unity game development company crafting immersive 2D, 3D, AR & VR games. Hire expert Unity game developers to bring your vision to life."
+  },
+  "/services/unreal-engine-game-development": {
+    "file": "services-unreal-engine-game-development.html",
+    "title": "Unreal Engine Game Development Company | AlbionTheory",
+    "description": "Hire AlbionTheory, a top Unreal Engine game development company, to build stunning custom 2D & 3D games. Our Unreal game developers turn ideas into hits."
+  },
+  "/services/web3-game-development": {
+    "file": "services-web3-game-development.html",
+    "title": "Web3 Game Development Company | Web3 Game Developers",
+    "description": "AlbionTheory is a leading Web3 game development company that creates blockchain, NFT, and play-to-earn games with expert developers and designers."
+  },
+  "/white-label-casino": {
+    "file": "white-label-casino.html",
+    "title": "White Label Online Casino & Crypto Casino Software | AlbionTheory",
+    "description": "Launch your own branded online casino with AlbionTheory White Label Casino and Crypto Casino Software solutions built for speed, security, and scalability."
+  }
+}

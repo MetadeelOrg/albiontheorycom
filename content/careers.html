@@ -1,0 +1,100 @@
+<main class="relative overflow-x-hidden md:overflow-visible mt-12 pt-12">
+  <section class="py-[2rem]" id="careers">
+    <div class="max-w-[1336px] md:px-[30px] px-[15px] mx-auto">
+      <div class="text-center md:w-[90%] mx-auto w-full md:pb-[2rem] pb-[1rem]">
+        <h1 class="inline-block w-fit mx-auto my-4 px-0 md:px-10 text-[26px] md:text-[35px] leading-[32px] md:leading-[1.5] tracking-0 md:tracking-[2px] text-white [-webkit-text-stroke:1px_#ff8600] text-center relative max-w-full md:max-w-[90%] box-border font-bold uppercase before:content-[''] before:absolute before:top-[20px] before:w-[71px] before:h-[20px] before:left-0 before:-translate-x-full  before:bg-none md:before:bg-[url('/common/head-sep.webp')] before:bg-no-repeat before:bg-center before:bg-contain after:content-[''] after:absolute after:top-[20px] after:w-[71px] after:h-[20px] after:right-0 after:translate-x-full after:bg-none md:after:bg-[url('/common/head-sep.webp')] after:bg-no-repeat after:bg-center after:bg-contain">Careers at AlbionTheory</h1>
+        <p class="text-[15px] md:text-[18px] leading-[24px] md:leading-[28px] text-[#e6e6e6] mb-[2rem]">Interested in building games with us? Choose a role and share your LinkedIn profile and CV.</p>
+      </div>
+      <div class="mx-auto md:w-[90%] career-form-card rounded-lg border border-[#333] bg-[#161313] p-6">
+        <h2 class="uppercase text-left mb-4 text-[22px] leading-[32px] lg:text-[30px] lg:leading-[40px] text-white [-webkit-text-stroke:1px_#ff8600] font-bold">Send us your application</h2>
+        <p class="mb-4 text-[14px] text-[#aaa]">We collect your operating system, IP address, and approximate city and country when available with your submission.</p>
+        <form action="/api/submissions" method="post" enctype="multipart/form-data" data-submission="career">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+            <div class="w-full md:col-span-6">
+              <label class="text-[14px] lg:text-[16px] block mb-2 font-medium text-white" for="career-name">Full name</label>
+              <input
+              class="w-full text-[14px] lg:text-[16px] rounded-md border border-transparent bg-[#281f17] p-2 h-[50px] text-white placeholder:text-[#aaa] transition focus:border-[#c57111] focus:outline-none focus:ring-0"
+              id="career-name"
+              name="name"
+              type="text"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              required
+            >
+            </div>
+            <div class="w-full md:col-span-6">
+              <label class="text-[14px] lg:text-[16px] block mb-2 font-medium text-white" for="career-phone">Phone number</label>
+              <input
+              class="w-full text-[14px] lg:text-[16px] rounded-md border border-transparent bg-[#281f17] p-2 h-[50px] text-white placeholder:text-[#aaa] transition focus:border-[#c57111] focus:outline-none focus:ring-0"
+              id="career-phone"
+              name="phone"
+              type="tel"
+              placeholder="Enter your phone number"
+              autocomplete="tel"
+              required
+            >
+            </div>
+            <div class="w-full md:col-span-6">
+              <label class="text-[14px] lg:text-[16px] block mb-2 font-medium text-white" for="career-linkedin">LinkedIn profile</label>
+              <input
+              class="w-full text-[14px] lg:text-[16px] rounded-md border border-transparent bg-[#281f17] p-2 h-[50px] text-white placeholder:text-[#aaa] transition focus:border-[#c57111] focus:outline-none focus:ring-0"
+              id="career-linkedin"
+              name="linkedin"
+              type="url"
+              placeholder="https://www.linkedin.com/in/your-profile"
+              required
+            >
+            </div>
+            <div class="w-full md:col-span-6">
+              <label class="text-[14px] lg:text-[16px] block mb-2 font-medium text-white" for="career-role">Role of interest</label>
+              <div class="relative w-full">
+                <select
+                  class="w-full text-[14px] lg:text-[16px] rounded-md border border-transparent bg-[#281f17] p-2 h-[50px] text-white placeholder:text-[#aaa] transition focus:border-[#c57111] focus:outline-none focus:ring-0 appearance-none pr-10"
+                  id="career-role"
+                  name="role"
+                  required
+                >
+                  <option value="" selected disabled>Select a role</option>
+                  <option value="lead-blockchain-engineer">Lead Blockchain Engineer</option>
+                  <option value="cpp-developer">C++ Developer</option>
+                  <option value="python-developer">Python Developer</option>
+                  <option value="java-developer">Java Developer (Collaboration)</option>
+                </select>
+                <div
+                  class="pointer-events-none absolute inset-y-0 right-3 flex items-center"
+                  aria-hidden="true"
+                >
+                  <svg
+                  class="w-4 h-4 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                ><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+              </div>
+            </div>
+            <div class="w-full md:col-span-12">
+              <label class="text-[14px] lg:text-[16px] block mb-2 font-medium text-white" for="career-cv">CV (PDF, DOC, or DOCX, up to 3 MB)</label>
+              <input
+              class="w-full text-[14px] lg:text-[16px] rounded-md border border-transparent bg-[#281f17] p-2 h-[50px] text-white placeholder:text-[#aaa] transition focus:border-[#c57111] focus:outline-none focus:ring-0 career-cv-input"
+              id="career-cv"
+              name="cv"
+              type="file"
+              accept=".pdf,.doc,.docx"
+              required
+            >
+            </div>
+            <div class="w-full md:col-span-12 mt-2 text-center">
+              <button
+                type="submit"
+                class="w-full rounded bg-[#F57C00] cursor-pointer px-4 py-2 text-[16px] lg:text-[18px] font-semibold text-white transition-colors hover:bg-[#e77007]"
+              >Validate application</button>
+              <div id="form-alert" class="alert mt-3 text-left d-none text-green-400" role="status"></div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>

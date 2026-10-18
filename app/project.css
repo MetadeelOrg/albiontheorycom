@@ -1,0 +1,89 @@
+.page-template { display: contents; }
+
+.site-header {
+  position: fixed;
+  z-index: 1000;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  padding: 10px 25px;
+  transition: background-color .3s ease;
+}
+.site-header[data-scrolled="true"], .site-header[data-open="true"] { background: #080808f5; }
+.site-logo { display: flex; }
+.site-logo img { display: block; object-fit: contain; height: 50px;}
+.logo-text { font-size: 16px; padding:12px }
+.mobile-toggle { display: none; }
+.site-navigation { display: flex; align-items: center; flex: 1; }
+.nav-links { display: flex; align-items: center; gap: 20px; margin: 0 auto; }
+.nav-links > li > :is(a, button) { display: block; padding: 8px; font-size: 16px; font-weight: 600; }
+.nav-links button { cursor: pointer; }
+.nav-links button span { margin-left: 5px; font-size: 10px; }
+.nav-links > li > a:hover, .service-links a:hover, .service-links [aria-current="page"] { color: #ff8600; }
+.services-menu { position: relative; }
+.service-links {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 270px;
+  max-height: min(70vh, 550px);
+  overflow-y: auto;
+  background: #121212;
+  border: 1px solid #563416;
+  padding: 6px 0;
+}
+.service-links a { display: block; padding: 8px 14px; font-size: 14px; }
+.nav-contact {
+  flex-shrink: 0;
+  padding: 4px 16px;
+  color: #fff;
+  background: #f57c00;
+  text-transform: uppercase;
+  clip-path: polygon(0 8px,8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%);
+}
+.nav-contact:hover { background: #e67c03; }
+#about-us, #case-study, #portfolio, #footer { scroll-margin-top: 76px; }
+
+@media (max-width: 1023px) {
+  .site-header { height: 68px; justify-content: space-between; padding-inline: 15px; }
+  .mobile-toggle { display: flex; cursor: pointer; flex-direction: column; gap: 4px; padding: 10px; }
+  .mobile-toggle span { display: block; background: #fff; width: 24px; height: 2px; }
+  .site-navigation {
+    position: fixed;
+    inset: 68px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow-y: auto;
+    background: #080808;
+    visibility: hidden;
+    transform: translateX(100%);
+    transition: transform .3s ease, visibility .3s;
+    padding: 10px 24px 36px;
+  }
+  .site-header[data-open="true"] .site-navigation { visibility: visible; transform: none; }
+  .nav-links { display: block; width: 100%; }
+  .nav-links > li { border-bottom: 1px solid #3d3c44; padding: 10px 0; }
+  .service-links { position: static; max-height: none; border: 0; }
+}
+
+.page-template > main, .page-template > footer { overflow-x: clip; }
+.testimonial-slider { overflow: hidden; }
+.testimonial-slider .swiper-wrapper { display: flex; }
+.testimonial-slider .swiper-slide { flex: 0 0 100%; min-width: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header, .site-navigation, .page-template .slick-track, .page-template .swiper-wrapper {
+    transition: none !important;
+  }
+}
+
+.career-form-card { max-width: 800px; }
+.career-cv-input::file-selector-button {
+  margin-inline-end: 12px;
+  padding: 4px 10px;
+  border: 1px solid #c57111;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+}
